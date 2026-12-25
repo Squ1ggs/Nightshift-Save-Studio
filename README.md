@@ -25,7 +25,7 @@ without ever touching your original save. Every change goes into a fresh, verifi
 | 💪 **Capacity & bonuses** | Carry weight, cyberware capacity, health, stamina, armor, RAM, crit chance / damage, movement speed |
 | 🎒 **Inventory** | Money, ammo, components, any of ~10,800 items from the game's own item database, delete, stash ↔ backpack, duplicate, equip |
 | 🔫 **Weapons** | Tier 1 → 5++, fit or remove mods, scopes and muzzles, stat bonuses, one-click **Max all weapons** |
-| ⭐ **Iconic weapons** | Add any of 115 iconics at your level, Tier 1 or Tier 5++ |
+| ⭐ **Iconic weapons** | Add any of 116 iconics, including Boar Carver, at your level, Tier 1 or Tier 5++ |
 | 🚗 **World** | Every garage vehicle, fast travel points, quest-fact shortcuts (romance, Johnny), position, game clock, recipes, wardrobe |
 | 🎨 **Appearance** | Voice, body type, appearance presets (export / import), cyber-arm look fix |
 | 🔁 **Moving saves** | Xbox → Steam / PC and back, a copy for games without Phantom Liberty, full save-folder backups |
@@ -48,11 +48,11 @@ The app opens in the new layout (step tracker, save thumbnails, section badges).
 
 ## ⬇️ Download & install
 
-1. Grab **`NightshiftSaveStudio-1.0.2-portable.zip`** from the [latest release](https://github.com/Squ1ggs/Nightshift-Save-Studio/releases/latest).
+1. Grab **`NightshiftSaveStudio-1.0.3-portable.zip`** from the [latest release](https://github.com/Squ1ggs/Nightshift-Save-Studio/releases/latest).
 2. Extract it anywhere (your Documents folder is fine) and run **`NightshiftSaveStudio.exe`** inside the `NightshiftSaveStudio` folder.
 3. Windows SmartScreen may say the app is from an unknown publisher (it isn't code-signed). Click **More info → Run anyway**.
 
-To update, extract a newer release over the same folder — your exports, backups and settings stay. **1.0.2** polishes Tune item (Set value) and puts the load-menu bottom message under the Review list.
+To update, extract a newer release over the same folder — your exports, backups and settings stay. **1.0.3** edits Cyberpunk 2077 **2.5 and 2.51** saves.
 
 ## 🚀 Quick start
 
@@ -73,7 +73,7 @@ wait a minute for sync, then **Install → Xbox** and pick that slot. The whole 
 - Your original save is never edited in place.
 - Every export is re-read and compared byte for byte with what was intended before it's published.
 - Installs back up first — PC slots into their `old\` folder, Xbox profiles into `Backups\`.
-- Only the current save format (**277 / game build 2500**) can be edited. Older saves are shown, but editing is blocked.
+- Only save format **277** with game build **2500** (2.5) or **2510** (2.51) can be edited. Other versions are shown, but editing is blocked.
 
 ## ✅ Tested in game
 

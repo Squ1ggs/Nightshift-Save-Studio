@@ -10,10 +10,9 @@
 </p>
 
 **Nightshift Save Studio** is a save editor for Cyberpunk 2077 that works with **Steam, GOG and Epic (Windows PC) and Xbox** saves.
-Max out V, fix a build you regret, give yourself that iconic you missed, tune your guns, or move a playthrough between Xbox and PC —
-without ever touching your original save. Every change goes into a fresh, verified copy that you install only when you're happy with it.
+**New in 1.0.4 • Xbox cloud saves.** Open your Xbox save on Windows, edit V and upload a separate manual save straight to the cloud. Let your console sync and pick the new slot in **Load Game**.
 
-> No installer, no Python, nothing extra. Download, extract, run.
+[Download Nightshift](https://github.com/Squ1ggs/Nightshift-Save-Studio/releases/latest) · [Xbox cloud walkthrough](#xbox-cloud-saves)
 
 ---
 
@@ -48,11 +47,11 @@ The app opens in the new layout (step tracker, save thumbnails, section badges).
 
 ## ⬇️ Download & install
 
-1. Grab **`NightshiftSaveStudio-1.0.3-portable.zip`** from the [latest release](https://github.com/Squ1ggs/Nightshift-Save-Studio/releases/latest).
+1. Grab **`NightshiftSaveStudio-1.0.4-portable.zip`** from the [latest release](https://github.com/Squ1ggs/Nightshift-Save-Studio/releases/latest).
 2. Extract it anywhere (your Documents folder is fine) and run **`NightshiftSaveStudio.exe`** inside the `NightshiftSaveStudio` folder.
-3. Windows SmartScreen may say the app is from an unknown publisher (it isn't code-signed). Click **More info → Run anyway**.
+3. The Windows build is unsigned. Download it from this repository and check the release file’s SHA-256 digest if Windows prompts you.
 
-To update, extract a newer release over the same folder — your exports, backups and settings stay. **1.0.3** edits Cyberpunk 2077 **2.5 and 2.51** saves.
+To update, extract a newer release over the same folder — your exports, backups and settings stay. **1.0.4** edits Cyberpunk 2077 **2.5 and 2.51** saves.
 
 ## 🚀 Quick start
 
@@ -63,16 +62,24 @@ To update, extract a newer release over the same folder — your exports, backup
 5. **Install** it: as a new Steam / PC save, over an existing one (backed up first), or into an Xbox slot.
 6. Load it in game — look for your caption on the save picture.
 
-### 🎮 Xbox saves
+### Xbox cloud saves
 
-The Xbox app keeps saves in a synced store, so edited saves go into a slot the game made: make a new manual save in game, quit,
-wait a minute for sync, then **Install → Xbox** and pick that slot. The whole Xbox profile is backed up first.
+1. Let Cyberpunk finish syncing. Quit the game on PC and Xbox and remove it from Quick Resume.
+2. Sign into the Xbox app on Windows with the account you play on. In Nightshift, select **Xbox cloud** and double-click the slot you want to edit.
+3. Make your changes and select **Save edited copy**. Choose **Upload as new save** to keep your original, or **Replace original** to update that slot after a backup.
+4. Launch Cyberpunk on Xbox, let it sync and choose **Load Game**.
+
+To recover a previous version, go to **Xbox cloud → Local backups** on the same Windows account. Select a backup by slot and date, then choose **Restore as new save**. Your current slot stays in place.
+
+### Local Xbox saves on Windows
+
+For a local Xbox installation, create a manual slot in the game first, quit and let it sync. Choose **Install → Xbox** and select that slot. Nightshift backs up the local Xbox profile first.
 
 ## 🛡️ Safe by design
 
-- Your original save is never edited in place.
+- Edits start on a working copy. Replacing a cloud slot requires confirmation.
 - Every export is re-read and compared byte for byte with what was intended before it's published.
-- Installs back up first — PC slots into their `old\` folder, Xbox profiles into `Backups\`.
+- Installs back up first — PC slots into their `old\` folder, local Xbox profiles into `Backups\`.
 - Only save format **277** with game build **2500** (2.5) or **2510** (2.51) can be edited. Other versions are shown, but editing is blocked.
 
 ## ✅ Tested in game
@@ -83,7 +90,7 @@ Xbox → Steam conversion and the load-menu label. Steam → Xbox conversion has
 
 ## ❓ FAQ
 
-**Will this break my save?** Your original stays untouched, and installs are backed up. Still, keep your own backups — quest facts
+**Will this break my save?** Use **Upload as new save** to keep your original cloud slot. Still, keep your own backups — quest facts
 and some catalog items can do odd things if you go wild.
 
 **Does it work with mods?** It edits standard save data. Saves that depend on mods should be fine, but the app can't know what a mod expects.
